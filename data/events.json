@@ -1,194 +1,5 @@
 [
   {
-    "id": "japanese-national-ibjjf-jiu-jitsu-championship-2026|2026-12-03",
-    "title": "Japanese National IBJJF Jiu-Jitsu Championship 2026",
-    "type": "competition",
-    "date": "3 de Dezembro, 2026",
-    "location": "Aichi-ken Budokan, Nagoya",
-    "ctaLabel": "Ver Detalhes",
-    "icon": "🏆",
-    "dateISO": "2026-12-03",
-    "source": "ibjjf",
-    "sourceUrl": "https://ibjjf.com/events/japanese-national-ibjjf-jiu-jitsu-championship-2026",
-    "accentColor": "#007CC0",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
-    "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBazFtIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--e1c3c2241cbcdc29d547e9fedd180ab6c1f1ac98/bg-logo_japanese-national-ibjjf-2026.jpg"
-  },
-  {
-    "id": "japanese-national-ibjjf-jiu-jitsu-no-gi-championship-2026|2026-12-04",
-    "title": "Japanese National IBJJF Jiu-Jitsu No-Gi Championship 2026",
-    "type": "competition",
-    "date": "4 de Dezembro, 2026",
-    "location": "Aichi-ken Budokan, Nagoya",
-    "ctaLabel": "Ver Detalhes",
-    "icon": "🏆",
-    "dateISO": "2026-12-04",
-    "source": "ibjjf",
-    "sourceUrl": "https://ibjjf.com/events/japanese-national-ibjjf-jiu-jitsu-no-gi-championship-2026",
-    "accentColor": "#007CC0",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
-    "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbEptIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--18d4c3cf1de038c7191492032a5e580c53af7213/bg-logo_japanese-national-ibjjf-no-gi-2026.jpg"
-  },
-  {
-    "id": "master-international-jiu-jitsu-championship-asia-2026|2026-12-04",
-    "title": "Master International Jiu-Jitsu Championship - Asia 2026",
-    "type": "competition",
-    "date": "4 de Dezembro, 2026",
-    "location": "Aichi-ken Budokan, Nagoya",
-    "ctaLabel": "Ver Detalhes",
-    "icon": "🏆",
-    "dateISO": "2026-12-04",
-    "source": "ibjjf",
-    "sourceUrl": "https://ibjjf.com/events/master-international-jiu-jitsu-championship-asia-2026",
-    "accentColor": "#D37C01",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
-    "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbGRtIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--777a14cc30c8a716487af36145784e3547e71224/bg-logo_master-international-ibjjf---asia-2026.jpg"
-  },
-  {
-    "id": "waco-international-open-ibjjf-jiu-jitsu-championship-2026|2026-12-05",
-    "title": "Waco International Open IBJJF Jiu-Jitsu Championship 2026",
-    "type": "competition",
-    "date": "5 de Dezembro, 2026",
-    "location": "Extraco Event Center - Hall B & C, Waco",
-    "ctaLabel": "Ver Detalhes",
-    "icon": "🏆",
-    "dateISO": "2026-12-05",
-    "source": "ibjjf",
-    "sourceUrl": "https://ibjjf.com/events/waco-international-open-ibjjf-jiu-jitsu-championship-2026",
-    "accentColor": "#47AC34",
-    "scrapedAt": "2026-11-30T18:56:03.577Z"
-  },
-  {
-    "id": "waco-international-open-ibjjf-jiu-jitsu-no-gi-championship-2026|2026-12-05",
-    "title": "Waco International Open IBJJF Jiu-Jitsu No-Gi Championship 2026",
-    "type": "competition",
-    "date": "5 de Dezembro, 2026",
-    "location": "Extraco Event Center - Hall B & C, Waco",
-    "ctaLabel": "Ver Detalhes",
-    "icon": "🏆",
-    "dateISO": "2026-12-05",
-    "source": "ibjjf",
-    "sourceUrl": "https://ibjjf.com/events/waco-international-open-ibjjf-jiu-jitsu-no-gi-championship-2026",
-    "accentColor": "#47AC34",
-    "scrapedAt": "2026-11-30T18:56:03.577Z"
-  },
-  {
-    "id": "dublin-fall-international-open-ibjjf-jiu-jitsu-championship-2026|2026-12-05",
-    "title": "Dublin Fall International Open IBJJF Jiu-Jitsu Championship 2026",
-    "type": "competition",
-    "date": "5 de Dezembro, 2026",
-    "location": "Sport Ireland National Indoor Arena, Dublin",
-    "ctaLabel": "Ver Detalhes",
-    "icon": "🏆",
-    "dateISO": "2026-12-05",
-    "source": "ibjjf",
-    "sourceUrl": "https://ibjjf.com/events/dublin-fall-international-open-ibjjf-jiu-jitsu-championship-2026",
-    "accentColor": "#007C3F",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
-    "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa1ZpIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--cd9cbae7731ae41f584a33c57fffdff728de5040/bg-logo_dublin-fall-international-open-ibjjf-2026.jpg"
-  },
-  {
-    "id": "dublin-fall-international-open-ibjjf-jiu-jitsu-no-gi-championship-2026|2026-12-05",
-    "title": "Dublin Fall International Open IBJJF Jiu-Jitsu No-Gi Championship 2026",
-    "type": "competition",
-    "date": "5 de Dezembro, 2026",
-    "location": "Sport Ireland National Indoor Arena, Dublin",
-    "ctaLabel": "Ver Detalhes",
-    "icon": "🏆",
-    "dateISO": "2026-12-05",
-    "source": "ibjjf",
-    "sourceUrl": "https://ibjjf.com/events/dublin-fall-international-open-ibjjf-jiu-jitsu-no-gi-championship-2026",
-    "accentColor": "#007C3F",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
-    "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa2hpIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--308b762c2442ca5b266394400832231e1fe181c3/bg-logo_dublin-fall-international-open-ibjjf-no-gi-2026.jpg"
-  },
-  {
-    "id": "ufk-3-edicao-arena|2026-12-05",
-    "title": "UFK 3ª Edição Arena",
-    "type": "competition",
-    "date": "5 de Dezembro, 2026",
-    "location": "Brasília-DF, Brazil",
-    "ctaLabel": "Ver Detalhes",
-    "icon": "🏆",
-    "dateISO": "2026-12-05",
-    "source": "smoothcomp",
-    "sourceUrl": "https://smoothcomp.com/en/event/36380",
-    "imageUrl": "https://smoothcomp.com/pictures/t/10697533-25il/ufk-3a-edicao-arena-2026.jpg",
-    "scrapedAt": "2026-11-30T18:56:03.577Z"
-  },
-  {
-    "id": "asian-kids-ibjjf-jiu-jitsu-championship-2026|2026-12-06",
-    "title": "Asian Kids IBJJF Jiu-Jitsu Championship 2026",
-    "type": "competition",
-    "date": "6 de Dezembro, 2026",
-    "location": "Aichi-ken Budokan, Nagoya",
-    "ctaLabel": "Ver Detalhes",
-    "icon": "🏆",
-    "dateISO": "2026-12-06",
-    "source": "ibjjf",
-    "sourceUrl": "https://ibjjf.com/events/asian-kids-ibjjf-jiu-jitsu-championship-2026",
-    "accentColor": "#C1AC57",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
-    "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbHhtIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--74dcbdf9dd54207c77a98d09130eeec11e962094/bg-logo_asian-kids-ibjjf-2026.jpg"
-  },
-  {
-    "id": "waco-kids-international-open-ibjjf-jiu-jitsu-championship-2026|2026-12-06",
-    "title": "Waco Kids International Open IBJJF Jiu-Jitsu Championship 2026",
-    "type": "competition",
-    "date": "6 de Dezembro, 2026",
-    "location": "Extraco Event Center - Hall B & C, Waco",
-    "ctaLabel": "Ver Detalhes",
-    "icon": "🏆",
-    "dateISO": "2026-12-06",
-    "source": "ibjjf",
-    "sourceUrl": "https://ibjjf.com/events/waco-kids-international-open-ibjjf-jiu-jitsu-championship-2026",
-    "accentColor": "#47AC34",
-    "scrapedAt": "2026-11-30T18:56:03.577Z"
-  },
-  {
-    "id": "dublin-fall-kids-international-open-ibjjf-jiu-jitsu-championship-2026|2026-12-06",
-    "title": "Dublin Fall Kids International Open IBJJF Jiu-Jitsu Championship 2026",
-    "type": "competition",
-    "date": "6 de Dezembro, 2026",
-    "location": "Sport Ireland National Indoor Arena, Dublin",
-    "ctaLabel": "Ver Detalhes",
-    "icon": "🏆",
-    "dateISO": "2026-12-06",
-    "source": "ibjjf",
-    "sourceUrl": "https://ibjjf.com/events/dublin-fall-kids-international-open-ibjjf-jiu-jitsu-championship-2026",
-    "accentColor": "#007C3F",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
-    "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBazlpIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--268683c8515d991d0712d218c8d52c50f7ea38ef/bg-logo_dublin-fall-kids-international-open-ibjjf-2026.png"
-  },
-  {
-    "id": "copa-missoes-de-judo-2026|2026-12-06",
-    "title": "Copa Missões de Judô 2026",
-    "type": "competition",
-    "date": "6 de Dezembro, 2026",
-    "location": "Trindade do Sul/RS, Brazil",
-    "ctaLabel": "Ver Detalhes",
-    "icon": "🏆",
-    "dateISO": "2026-12-06",
-    "source": "smoothcomp",
-    "sourceUrl": "https://sul.smoothcomp.com/en/event/30184",
-    "imageUrl": "https://smoothcomp.com/pictures/t/8036221-dg9k/copa-missoes-de-judo-2026.jpg",
-    "scrapedAt": "2026-11-30T18:56:03.577Z"
-  },
-  {
-    "id": "copa-do-brasil-2026-cjjb|2026-12-06",
-    "title": "COPA DO BRASIL 2026 CJJB",
-    "type": "competition",
-    "date": "6 de Dezembro, 2026",
-    "location": "FEIRA DE SANTANA - BAHIA - BRASIL, Brazil",
-    "ctaLabel": "Ver Detalhes",
-    "icon": "🏆",
-    "dateISO": "2026-12-06",
-    "source": "smoothcomp",
-    "sourceUrl": "https://fijjd.smoothcomp.com/en/event/34161",
-    "imageUrl": "https://smoothcomp.com/pictures/t/9341226-v1o4/copa-do-brasil-2026-cjjb.jpg",
-    "scrapedAt": "2026-11-30T18:56:03.577Z"
-  },
-  {
     "id": "world-ibjjf-jiu-jitsu-no-gi-championship-2026|2026-12-10",
     "title": "World IBJJF Jiu-Jitsu No-Gi Championship 2026",
     "type": "competition",
@@ -200,7 +11,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/world-ibjjf-jiu-jitsu-no-gi-championship-2026",
     "accentColor": "#003C88",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbjVsIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--c08325b5d3964d1a4b8170e5ccc0666f36781d5a/bg-logo_world-ibjjf-no-gi-2026.jpg"
   },
   {
@@ -215,7 +26,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/kids-international-ibjjf-jiu-jitsu-championship-las-vegas-2026",
     "accentColor": "#61B2E5",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBaUJwIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--8e4040b56ccf01db75a9b7788de37ee562acf43c/bg-logo_kids-international-ibjjf---las-vegas-2026.jpg"
   },
   {
@@ -230,7 +41,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/kids-international-ibjjf-jiu-jitsu-no-gi-championship-las-vegas-2026",
     "accentColor": "#61B2E5",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBaXRwIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--34298815db01f81d285035dbacc701c5c61c84a7/bg-logo_kids-international-ibjjf-no-gi---las-vegas-2026.jpg"
   },
   {
@@ -245,7 +56,7 @@
     "source": "smoothcomp",
     "sourceUrl": "https://adcc.smoothcomp.com/en/event/33643",
     "imageUrl": "https://smoothcomp.com/pictures/t/10534954-epq6/adcc-brazil-open-macae-2026.jpg",
-    "scrapedAt": "2026-11-30T18:56:03.577Z"
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
   },
   {
     "id": "gp-melhores-de-2026|2026-12-12",
@@ -259,7 +70,7 @@
     "source": "smoothcomp",
     "sourceUrl": "https://fijjd.smoothcomp.com/en/event/34274",
     "imageUrl": "https://smoothcomp.com/pictures/t/9371420-bslu/gp-melhores-de-2026.jpg",
-    "scrapedAt": "2026-11-30T18:56:03.577Z"
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
   },
   {
     "id": "copa-dos-campeoes-desafio-golden-score-2026|2026-12-13",
@@ -273,7 +84,7 @@
     "source": "smoothcomp",
     "sourceUrl": "https://sul.smoothcomp.com/en/event/30192",
     "imageUrl": "https://smoothcomp.com/pictures/t/8036546-s583/copa-dos-campeoes-desafio-golden-score-2026.jpg",
-    "scrapedAt": "2026-11-30T18:56:03.577Z"
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
   },
   {
     "id": "compnet-regional-sudeste-2026|2026-12-13",
@@ -287,7 +98,7 @@
     "source": "smoothcomp",
     "sourceUrl": "https://compnet.smoothcomp.com/en/event/34258",
     "imageUrl": "https://smoothcomp.com/pictures/t/10502466-lp9f/compnet-regional-sudeste-2026.jpg",
-    "scrapedAt": "2026-11-30T18:56:03.577Z"
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
   },
   {
     "id": "copa-gaucha-de-jiu-jitsu-7-etapa-2026|2026-12-13",
@@ -301,7 +112,7 @@
     "source": "smoothcomp",
     "sourceUrl": "https://copagaucha.smoothcomp.com/en/event/34308",
     "imageUrl": "https://smoothcomp.com/pictures/t/9420501-i16q/copa-gaucha-de-jiu-jitsu-7o-etapa-2026.jpg",
-    "scrapedAt": "2026-11-30T18:56:03.577Z"
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
   },
   {
     "id": "2-blue-fight-open|2026-12-13",
@@ -315,7 +126,7 @@
     "source": "smoothcomp",
     "sourceUrl": "https://smoothcomp.com/en/event/36321",
     "imageUrl": "https://smoothcomp.com/pictures/t/10649767-x9vm/2o-blue-fight-open-unidade-nazare-2026.jpg",
-    "scrapedAt": "2026-11-30T18:56:03.577Z"
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
   },
   {
     "id": "regional-centro-oeste-2026|2026-12-19",
@@ -329,7 +140,7 @@
     "source": "smoothcomp",
     "sourceUrl": "https://compnet.smoothcomp.com/en/event/35661",
     "imageUrl": "https://smoothcomp.com/pictures/t/10104079-v63y/regional-centro-oeste-2026.jpg",
-    "scrapedAt": "2026-11-30T18:56:03.577Z"
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
   },
   {
     "id": "rio-summer-international-open-ibjjf-jiu-jitsu-championship-2027|2027-01-08",
@@ -343,7 +154,7 @@
     "source": "cbjj",
     "sourceUrl": "https://cbjj.com.br/events/rio-summer-international-open-ibjjf-jiu-jitsu-championship-2027",
     "accentColor": "#01ABCE",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://cbjj.com.br/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbkFiIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--5c7b6e8d330ffdd77db4e2ba7cabbacad435e956/bg-logo_rio-summer-international-open-ibjjf-2027.jpg"
   },
   {
@@ -358,7 +169,7 @@
     "source": "cbjj",
     "sourceUrl": "https://cbjj.com.br/events/rio-summer-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
     "accentColor": "#01ABCE",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://cbjj.com.br/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBblViIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--6ba5b86aeb49b2f97025a32559304904880e9c34/bg-logo_rio-summer-international-open-ibjjf-no-gi-2027.jpg"
   },
   {
@@ -373,7 +184,7 @@
     "source": "cbjj",
     "sourceUrl": "https://cbjj.com.br/events/rio-summer-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
     "accentColor": "#01ABCE",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://cbjj.com.br/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbm9iIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--959bfbbcc773ceee4f0ef2ef0504d459a9ce8b4c/bg-logo_rio-summer-kids-international-open-ibjjf-2027.jpg"
   },
   {
@@ -388,7 +199,7 @@
     "source": "cbjj",
     "sourceUrl": "https://cbjj.com.br/events/rio-summer-kids-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
     "accentColor": "#01ABCE",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://cbjj.com.br/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbjhiIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--ca2f8b83670e9bbfcb45f747a7d3f84bd12759f1/bg-logo_rio-summer-kids-international-open-ibjjf-no-gi-2027.jpg"
   },
   {
@@ -403,7 +214,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027",
     "accentColor": "#002478",
-    "scrapedAt": "2026-11-30T18:56:03.577Z"
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
   },
   {
     "id": "dallas-winter-international-open-ibjjf-jiu-jitsu-championship-2027|2027-01-16",
@@ -417,7 +228,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/dallas-winter-international-open-ibjjf-jiu-jitsu-championship-2027",
     "accentColor": "#1F8FD4",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBcEo0IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--3537e0e2cc5fe961d5769e83756b78d9f24cfeee/bg-logo_dallas-winter-international-open-championship-2027.jpg"
   },
   {
@@ -432,7 +243,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/dallas-winter-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
     "accentColor": "#1F8FD4",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBcGQ0IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--9d40ad8666b1df2eb22601882c737e79dd3a8313/bg-logo_dallas-winter-international-open-no-gi-championship--2027.jpg"
   },
   {
@@ -447,7 +258,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/san-jose-winter-international-open-ibjjf-jiu-jitsu-championship-2027",
     "accentColor": "#EA5B0C",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBdmQ0IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--93d0517408fe8095fc69b97ab8a98415b218c537/bg-logo_san-jose-winter-international-open-ibjjf-2027.jpg"
   },
   {
@@ -462,7 +273,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/san-jose-winter-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
     "accentColor": "#EA5B0C",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBdnA0IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--2bbf55961f7d15b09fc132f42a64bd5cc76c628b/bg-logo_san-jose-winter-international-open-ibjjf-no-gi-2027.jpg"
   },
   {
@@ -477,7 +288,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/dallas-winter-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
     "accentColor": "#1F8FD4",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBcHg0IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--4fc3b854ff2b1360bf6072723b70b99040320ef6/bg-logo_dallas-winter-kids-international-open-championship-2027.jpg"
   },
   {
@@ -492,7 +303,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/san-jose-winter-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
     "accentColor": "#EA5B0C",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBdjk0IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--d6fb4bd10861222481f5673cbe54b65c4a352cd4/bg-logo_san-jose-winter-kids-international-open-ibjjf-2027.jpg"
   },
   {
@@ -507,7 +318,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/atlanta-winter-international-open-ibjjf-jiu-jitsu-championship-2027",
     "accentColor": "#DA304A",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBcUY0IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--7199408a09371b73c8a0a52232532e230d4bd4dd/bg-logo_atlanta-winter-international-open-championship-2027.jpg"
   },
   {
@@ -522,7 +333,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/atlanta-winter-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
     "accentColor": "#DA304A",
-    "scrapedAt": "2026-11-30T18:56:03.577Z"
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
   },
   {
     "id": "atlanta-winter-kids-international-open-ibjjf-jiu-jitsu-championship-2027|2027-01-24",
@@ -536,7 +347,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/atlanta-winter-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
     "accentColor": "#DA304A",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBcnQ1IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--3726c149ecbd64ded625b9e8c6eae09729837af3/bg-logo_atlanta-winter-kids-international-open-championship-2027.jpg"
   },
   {
@@ -551,7 +362,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/atlanta-winter-kids-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
     "accentColor": "#DA304A",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBc0I1IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--bc1d5d9ea7418fdeda63fe1219cf177f25a1b9a0/bg-logo_atlanta-winter-kids-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027.jpg"
   },
   {
@@ -566,7 +377,7 @@
     "source": "smoothcomp",
     "sourceUrl": "https://smoothcomp.com/en/event/35799",
     "imageUrl": "https://smoothcomp.com/pictures/t/10338958-os0z/carvalho-cup-2027.jpg",
-    "scrapedAt": "2026-11-30T18:56:03.577Z"
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
   },
   {
     "id": "campeonato-sul-brasileiro-de-jiu-jitsu-2027|2027-01-30",
@@ -580,7 +391,7 @@
     "source": "cbjj",
     "sourceUrl": "https://cbjj.com.br/events/campeonato-sul-brasileiro-de-jiu-jitsu-2027",
     "accentColor": "#99B933",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://cbjj.com.br/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBckliIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--3ce6c42ac4371e608be1c1ccd6815dcb02bdfde0/bg-logo_-sul-brasileiro-2027.jpeg"
   },
   {
@@ -595,7 +406,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/los-angeles-winter-international-open-ibjjf-jiu-jitsu-championship-2027",
     "accentColor": "#522582",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBZ1I1IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--6a94ddad7be377873bf69dbd0e7f75e74b74a1ad/bg-logo_los-angeles-winter-international-open-championship-2027.jpg"
   },
   {
@@ -610,8 +421,21 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/los-angeles-winter-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
     "accentColor": "#522582",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBZ2w1IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--7a3a30d65f5e6aab21ee6b23a3cd869ee8ca23b0/bg-logo_los-angeles-winter-international-open-no-gi-championship-2027.jpg"
+  },
+  {
+    "id": "ufk-4-edicao-arena|2027-01-30",
+    "title": "UFK 4ª Edição Arena",
+    "type": "competition",
+    "date": "30 de Janeiro, 2027",
+    "location": "Brasília-DF, Brazil",
+    "ctaLabel": "Ver Detalhes",
+    "icon": "🏆",
+    "dateISO": "2027-01-30",
+    "source": "smoothcomp",
+    "sourceUrl": "https://smoothcomp.com/en/event/37078",
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
   },
   {
     "id": "kids-international-ibjjf-jiu-jitsu-championship-florianopolis-2027|2027-01-31",
@@ -625,7 +449,7 @@
     "source": "cbjj",
     "sourceUrl": "https://cbjj.com.br/events/kids-international-ibjjf-jiu-jitsu-championship-florianopolis-2027",
     "accentColor": "#44B7FF",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://cbjj.com.br/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBcmNiIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--fd34d6efd015758ee5fc29aa1865a568ce5fe2db/bg-logo_kids-international-ibjjf---florianopolis-2027.jpeg"
   },
   {
@@ -640,7 +464,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/los-angeles-winter-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
     "accentColor": "#522582",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBZzU1IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--8715b87b36b7838a6df31d737e2cd74c0da54ce2/bg-logo_los-angeles-winter-kids-international-open-championship-2027.jpg"
   },
   {
@@ -655,7 +479,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/los-angeles-winter-kids-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
     "accentColor": "#522582",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBaE41IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--03b09e97962aee686ff929933c54d44e78b304cc/bg-logo_los-angeles-winter-kids-international-open-no-gi-championship-2027.jpg"
   },
   {
@@ -670,7 +494,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/memphis-international-open-ibjjf-jiu-jitsu-championship-2027",
     "accentColor": "#379DC3",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbUI2IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--a4bad39955bafd1c8de910107286f47be389efbe/bg-logo_memphis-international-open-championship-2027.jpg"
   },
   {
@@ -685,7 +509,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/memphis-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
     "accentColor": "#379DC3",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbVY2IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--9cb8d209e409540807171bd697a753adaf47841b/bg-logo_memphis-international-open-no-gi-championship-2027.jpg"
   },
   {
@@ -700,7 +524,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/albuquerque-international-open-ibjjf-jiu-jitsu-championship-2027",
     "accentColor": "#DF4114",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbDZDIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--c02606d8df26b1b0e5f8db840cbc63fb5b757c32/bg-logo_albuquerque-international-open-championship-2027.jpg"
   },
   {
@@ -715,7 +539,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/albuquerque-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
     "accentColor": "#DF4114",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbU9DIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--e95d799b53688fc8706545be7e146ee61c863f71/bg-logo_albuquerque-international-open-no-gi-championship-2027.jpg"
   },
   {
@@ -730,7 +554,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/london-international-open-ibjjf-jiu-jitsu-championship-2027",
     "accentColor": "#303A82",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBb2VEIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--da2973f1bca8905efe7c39fdd2995b5eb33e6d39/bg-logo_london-international-open-championship-2026.jpeg"
   },
   {
@@ -745,7 +569,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/london-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
     "accentColor": "#303A82",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBb3lEIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--d96d7bbf669b7ecdca568537bfc5294442fa65b2/bg-logo_london-international-open-no-gi-championship-2027.jpeg"
   },
   {
@@ -760,7 +584,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/albuquerque-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
     "accentColor": "#DF4114",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBbWlDIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--9b26702acb34c181290b95a10cf3f8a981b590b5/bg-logo_albuquerque-kids-international-open-championship-2027.jpg"
   },
   {
@@ -775,7 +599,7 @@
     "source": "cbjj",
     "sourceUrl": "https://cbjj.com.br/events/teresopolis-international-open-ibjjf-jiu-jitsu-championship-2027",
     "accentColor": "#E62331",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://cbjj.com.br/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBaFVjIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--f341dc1268880fc312d49d7674039264ca1e4f67/bg-logo_teresopolis-international-open-ibjjf-2027.jpeg"
   },
   {
@@ -790,7 +614,7 @@
     "source": "cbjj",
     "sourceUrl": "https://cbjj.com.br/events/teresopolis-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
     "accentColor": "#E62331",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://cbjj.com.br/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBaG9jIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--f5223cdd2e7a00ad7e710ef299ae2e4cb64812ca/bg-logo_teres%C3%B3polis-international-open-ibjjf-no-gi-2027.jpeg"
   },
   {
@@ -805,7 +629,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/austin-winter-international-open-ibjjf-jiu-jitsu-championship-2027",
     "accentColor": "#AE1817",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBdWQ2IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--1717a23fe05f44171db1fc135472798ba09c024e/bg-logo_austin-winter-international-open-championship-2027.jpg"
   },
   {
@@ -820,8 +644,36 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/austin-winter-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
     "accentColor": "#AE1817",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBdVI2IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--646ba6c7c0def3732a50c936d77c48e89adcc1ce/bg-logo_austin-winter-international-open-no-gi-championship-2027.jpg"
+  },
+  {
+    "id": "boise-international-open-ibjjf-jiu-jitsu-championship-2027|2027-02-20",
+    "title": "Boise International Open IBJJF Jiu-Jitsu Championship 2027",
+    "type": "competition",
+    "date": "20 de Fevereiro, 2027",
+    "location": "The Center at the Canyon County Fair, Caldwell",
+    "ctaLabel": "Ver Detalhes",
+    "icon": "🏆",
+    "dateISO": "2027-02-20",
+    "source": "ibjjf",
+    "sourceUrl": "https://ibjjf.com/events/boise-international-open-ibjjf-jiu-jitsu-championship-2027",
+    "accentColor": "#F25824",
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
+  },
+  {
+    "id": "boise-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027|2027-02-20",
+    "title": "Boise International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
+    "type": "competition",
+    "date": "20 de Fevereiro, 2027",
+    "location": "The Center at the Canyon County Fair, Caldwell",
+    "ctaLabel": "Ver Detalhes",
+    "icon": "🏆",
+    "dateISO": "2027-02-20",
+    "source": "ibjjf",
+    "sourceUrl": "https://ibjjf.com/events/boise-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+    "accentColor": "#F25824",
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
   },
   {
     "id": "teresopolis-kids-international-open-ibjjf-jiu-jitsu-championship-2027|2027-02-21",
@@ -835,7 +687,7 @@
     "source": "cbjj",
     "sourceUrl": "https://cbjj.com.br/events/teresopolis-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
     "accentColor": "#E62331",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://cbjj.com.br/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBaDhjIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--130e70c986a36391df751685e491f66669ea2065/bg-logo_teres%C3%B3polis-kids-international-open-ibjjf-2027.jpeg"
   },
   {
@@ -850,7 +702,7 @@
     "source": "cbjj",
     "sourceUrl": "https://cbjj.com.br/events/teresopolis-kids-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
     "accentColor": "#E62331",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://cbjj.com.br/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBaVFjIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--277873d5481a9992f6012ce1e9b1b1cb868bd24d/bg-logo_teres%C3%B3polis-kids-international-open-ibjjf-no-gi-2027.jpeg"
   },
   {
@@ -865,7 +717,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/austin-winter-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
     "accentColor": "#AE1817",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBdTU2IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--9e0b0a316a55c97b64cb448a973415a7ecd88c1f/bg-logo_austin-winter-kids-international-open-championship-2027.jpg"
   },
   {
@@ -880,8 +732,22 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/austin-winter-kids-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
     "accentColor": "#AE1817",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBdk42IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--0dc03936444ac8908f6956680cdd34276ece257b/bg-logo_austin-winter-kids-international-open-no-gi-championship-2027.jpg"
+  },
+  {
+    "id": "boise-kids-international-open-ibjjf-jiu-jitsu-championship-2027|2027-02-21",
+    "title": "Boise Kids International Open IBJJF Jiu-Jitsu Championship 2027",
+    "type": "competition",
+    "date": "21 de Fevereiro, 2027",
+    "location": "The Center at the Canyon County Fair, Caldwell",
+    "ctaLabel": "Ver Detalhes",
+    "icon": "🏆",
+    "dateISO": "2027-02-21",
+    "source": "ibjjf",
+    "sourceUrl": "https://ibjjf.com/events/boise-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
+    "accentColor": "#F25824",
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
   },
   {
     "id": "campeonato-brasileiro-de-jiu-jitsu-idade-04-a-15-anos-2027|2027-02-25",
@@ -895,7 +761,7 @@
     "source": "cbjj",
     "sourceUrl": "https://cbjj.com.br/events/campeonato-brasileiro-de-jiu-jitsu-idade-04-a-15-anos-2027",
     "accentColor": "#50A901",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://cbjj.com.br/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBaWtjIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--af7d457ce8293e5bb7d7aba1a5df0fb9108678e4/bg-logo_.jpeg"
   },
   {
@@ -910,7 +776,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/orange-county-winter-international-open-ibjjf-jiu-jitsu-championship-2027",
     "accentColor": "#FF7908",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBdXFEIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--e9267ff91255f16aa8f0425c0c394d8a872af54f/bg-logo_orange-county-winter-international-open-championship-2027.jpeg"
   },
   {
@@ -925,7 +791,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/orange-county-winter-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
     "accentColor": "#FF7908",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBdStEIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--3c383eacd81b89dc299aba754a95d05ae6d34053/bg-logo_orange-county-winter-kids-international-open-ibjjf-2027.jpeg"
   },
   {
@@ -940,7 +806,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/madrid-international-open-ibjjf-jiu-jitsu-championship-2027",
     "accentColor": "#D32139",
-    "scrapedAt": "2026-11-30T18:56:03.577Z"
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
   },
   {
     "id": "madrid-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027|2027-03-06",
@@ -954,7 +820,50 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/madrid-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
     "accentColor": "#D32139",
-    "scrapedAt": "2026-11-30T18:56:03.577Z"
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
+  },
+  {
+    "id": "indianapolis-international-open-ibjjf-jiu-jitsu-championship-2027|2027-03-06",
+    "title": "Indianapolis International Open IBJJF Jiu-Jitsu Championship 2027",
+    "type": "competition",
+    "date": "6 de Março, 2027",
+    "location": "Indiana State Fairgrounds & Event Center - Harvest Pavilion, Indianapolis",
+    "ctaLabel": "Ver Detalhes",
+    "icon": "🏆",
+    "dateISO": "2027-03-06",
+    "source": "ibjjf",
+    "sourceUrl": "https://ibjjf.com/events/indianapolis-international-open-ibjjf-jiu-jitsu-championship-2027",
+    "accentColor": "#EF7204",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
+    "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBam1HIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--915f675a5d666a443f8e3980a62c77eb6e788706/bg-logo_indianapolis-international-open-ibjjf-2027.jpg"
+  },
+  {
+    "id": "indianapolis-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027|2027-03-06",
+    "title": "Indianapolis International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
+    "type": "competition",
+    "date": "6 de Março, 2027",
+    "location": "Indiana State Fairgrounds & Event Center - Harvest Pavilion, Indianapolis",
+    "ctaLabel": "Ver Detalhes",
+    "icon": "🏆",
+    "dateISO": "2027-03-06",
+    "source": "ibjjf",
+    "sourceUrl": "https://ibjjf.com/events/indianapolis-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+    "accentColor": "#EF7204",
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
+  },
+  {
+    "id": "indianapolis-kids-international-open-ibjjf-jiu-jitsu-championship-2027|2027-03-07",
+    "title": "Indianapolis Kids International Open IBJJF Jiu-Jitsu Championship 2027",
+    "type": "competition",
+    "date": "7 de Março, 2027",
+    "location": "Indiana State Fairgrounds & Event Center - Harvest Pavilion, Indianapolis",
+    "ctaLabel": "Ver Detalhes",
+    "icon": "🏆",
+    "dateISO": "2027-03-07",
+    "source": "ibjjf",
+    "sourceUrl": "https://ibjjf.com/events/indianapolis-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
+    "accentColor": "#EF7204",
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
   },
   {
     "id": "geneva-international-open-ibjjf-jiu-jitsu-championship-2027|2027-03-13",
@@ -968,7 +877,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/geneva-international-open-ibjjf-jiu-jitsu-championship-2027",
     "accentColor": "#911F1E",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBdUtDIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--64e929c07e042424a8bd7f33d070a8c63dc511e7/bg-logo_geneva-international-open-championship-2027.jpg"
   },
   {
@@ -983,7 +892,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/geneva-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
     "accentColor": "#911F1E",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBdWVDIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--a9fee62dd05250bafaeb469dc3861e7339892012/bg-logo_geneva-international-open-no-gi-championship-2027.jpg"
   },
   {
@@ -998,8 +907,136 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/pan-ibjjf-jiu-jitsu-championship-2027",
     "accentColor": "#5CACC0",
-    "scrapedAt": "2026-11-30T18:56:03.577Z",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
     "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBdHFCIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--60a01ea1d47b957c7cc59046225d746fe20c2119/bg-logo_pan-ibjjf-2027.jpg"
+  },
+  {
+    "id": "houston-spring-international-open-ibjjf-jiu-jitsu-championship-2027|2027-04-03",
+    "title": "Houston Spring International Open IBJJF Jiu-Jitsu Championship 2027",
+    "type": "competition",
+    "date": "3 de Abril, 2027",
+    "location": "Reliant Arena Hall D, Houston",
+    "ctaLabel": "Ver Detalhes",
+    "icon": "🏆",
+    "dateISO": "2027-04-03",
+    "source": "ibjjf",
+    "sourceUrl": "https://ibjjf.com/events/houston-spring-international-open-ibjjf-jiu-jitsu-championship-2027",
+    "accentColor": "#009FE5",
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
+  },
+  {
+    "id": "houston-spring-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027|2027-04-03",
+    "title": "Houston Spring International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
+    "type": "competition",
+    "date": "3 de Abril, 2027",
+    "location": "Reliant Arena Hall D, Houston",
+    "ctaLabel": "Ver Detalhes",
+    "icon": "🏆",
+    "dateISO": "2027-04-03",
+    "source": "ibjjf",
+    "sourceUrl": "https://ibjjf.com/events/houston-spring-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+    "accentColor": "#009FE5",
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
+  },
+  {
+    "id": "honolulu-spring-international-open-ibjjf-jiu-jitsu-championship-2027|2027-04-03",
+    "title": "Honolulu Spring International Open IBJJF Jiu-Jitsu Championship 2027",
+    "type": "competition",
+    "date": "3 de Abril, 2027",
+    "location": "Leilehua High School - Gymnasium, Wahiawa",
+    "ctaLabel": "Ver Detalhes",
+    "icon": "🏆",
+    "dateISO": "2027-04-03",
+    "source": "ibjjf",
+    "sourceUrl": "https://ibjjf.com/events/honolulu-spring-international-open-ibjjf-jiu-jitsu-championship-2027",
+    "accentColor": "#D2B502",
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
+  },
+  {
+    "id": "honolulu-spring-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027|2027-04-03",
+    "title": "Honolulu Spring International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
+    "type": "competition",
+    "date": "3 de Abril, 2027",
+    "location": "Leilehua High School - Gymnasium, Wahiawa",
+    "ctaLabel": "Ver Detalhes",
+    "icon": "🏆",
+    "dateISO": "2027-04-03",
+    "source": "ibjjf",
+    "sourceUrl": "https://ibjjf.com/events/honolulu-spring-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+    "accentColor": "#D2B502",
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
+  },
+  {
+    "id": "houston-spring-kids-international-open-ibjjf-jiu-jitsu-championship-2027|2027-04-04",
+    "title": "Houston Spring Kids International Open IBJJF Jiu-Jitsu Championship 2027",
+    "type": "competition",
+    "date": "4 de Abril, 2027",
+    "location": "Reliant Arena Hall D, Houston",
+    "ctaLabel": "Ver Detalhes",
+    "icon": "🏆",
+    "dateISO": "2027-04-04",
+    "source": "ibjjf",
+    "sourceUrl": "https://ibjjf.com/events/houston-spring-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
+    "accentColor": "#009FE5",
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
+  },
+  {
+    "id": "honolulu-spring-kids-international-open-ibjjf-jiu-jitsu-championship-2027|2027-04-04",
+    "title": "Honolulu Spring Kids International Open IBJJF Jiu-Jitsu Championship 2027",
+    "type": "competition",
+    "date": "4 de Abril, 2027",
+    "location": "Leilehua High School - Gymnasium, Wahiawa",
+    "ctaLabel": "Ver Detalhes",
+    "icon": "🏆",
+    "dateISO": "2027-04-04",
+    "source": "ibjjf",
+    "sourceUrl": "https://ibjjf.com/events/honolulu-spring-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
+    "accentColor": "#D2B502",
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
+  },
+  {
+    "id": "master-international-ibjjf-jiu-jitsu-championship-europe-2027|2027-04-22",
+    "title": "Master International IBJJF Jiu-Jitsu Championship - Europe 2027",
+    "type": "competition",
+    "date": "22 de Abril, 2027",
+    "location": "Centre Esportiu Municipal Olimpics Vall d'Hebron, Barcelona",
+    "ctaLabel": "Ver Detalhes",
+    "icon": "🏆",
+    "dateISO": "2027-04-22",
+    "source": "ibjjf",
+    "sourceUrl": "https://ibjjf.com/events/master-international-ibjjf-jiu-jitsu-championship-europe-2027",
+    "accentColor": "#009EFB",
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
+  },
+  {
+    "id": "paris-spring-international-open-ibjjf-jiu-jitsu-championship-2027|2027-05-08",
+    "title": "Paris Spring International Open IBJJF Jiu-Jitsu Championship 2027",
+    "type": "competition",
+    "date": "8 de Maio, 2027",
+    "location": "Stade Pierre de Coubertin, Paris",
+    "ctaLabel": "Ver Detalhes",
+    "icon": "🏆",
+    "dateISO": "2027-05-08",
+    "source": "ibjjf",
+    "sourceUrl": "https://ibjjf.com/events/paris-spring-international-open-ibjjf-jiu-jitsu-championship-2027",
+    "accentColor": "#5C2E91",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
+    "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa3FIIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--e791e8e9a1edd14af92a4e22cc8535349ebac43d/bg-logo_paris-spring-international-open-ibjjf-2027.jpeg"
+  },
+  {
+    "id": "paris-spring-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027|2027-05-08",
+    "title": "Paris Spring International Open IBJJF Jiu-Jitsu No-Gi Championship 2027",
+    "type": "competition",
+    "date": "8 de Maio, 2027",
+    "location": "Stade Pierre de Coubertin, Paris",
+    "ctaLabel": "Ver Detalhes",
+    "icon": "🏆",
+    "dateISO": "2027-05-08",
+    "source": "ibjjf",
+    "sourceUrl": "https://ibjjf.com/events/paris-spring-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+    "accentColor": "#5C2E91",
+    "scrapedAt": "2026-12-07T18:59:03.705Z",
+    "imageUrl": "https://ibjjf.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBaytIIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--4d7e5c8c70f22254f71546bfde2f2a0f43178b73/bg-logo_paris-spring-international-open-ibjjf-no-gi-2027.jpeg"
   },
   {
     "id": "guerra-pelo-podio-2-edicao|2027-05-16",
@@ -1013,7 +1050,35 @@
     "source": "smoothcomp",
     "sourceUrl": "https://smoothcomp.com/en/event/35219",
     "imageUrl": "https://smoothcomp.com/pictures/t/10553399-cuwg/guerra-pelo-podio-2a-edicao-2026.jpg",
-    "scrapedAt": "2026-11-30T18:56:03.577Z"
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
+  },
+  {
+    "id": "master-international-ibjjf-jiu-jitsu-championship-north-america-2027|2027-06-16",
+    "title": "Master International IBJJF Jiu-Jitsu Championship - North America 2027",
+    "type": "competition",
+    "date": "16 de Junho, 2027",
+    "location": "LBS Financial Credit Union Pyramid, Long Beach",
+    "ctaLabel": "Ver Detalhes",
+    "icon": "🏆",
+    "dateISO": "2027-06-16",
+    "source": "ibjjf",
+    "sourceUrl": "https://ibjjf.com/events/calendar",
+    "accentColor": "#0066B8",
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
+  },
+  {
+    "id": "world-ibjjf-jiu-jitsu-championship-2027|2027-06-17",
+    "title": "World IBJJF Jiu-Jitsu Championship 2027",
+    "type": "competition",
+    "date": "17 de Junho, 2027",
+    "location": "LBS Financial Credit Union Pyramid, Long Beach",
+    "ctaLabel": "Ver Detalhes",
+    "icon": "🏆",
+    "dateISO": "2027-06-17",
+    "source": "ibjjf",
+    "sourceUrl": "https://ibjjf.com/events/calendar",
+    "accentColor": "#003C88",
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
   },
   {
     "id": "world-master-ibjjf-jiu-jitsu-championship-2027|2027-08-26",
@@ -1027,7 +1092,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/calendar",
     "accentColor": "#FFFFFF",
-    "scrapedAt": "2026-11-30T18:56:03.577Z"
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
   },
   {
     "id": "jiu-jitsu-con-novice-international-2027|2027-08-26",
@@ -1041,7 +1106,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/calendar",
     "accentColor": "#FFFFFF",
-    "scrapedAt": "2026-11-30T18:56:03.577Z"
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
   },
   {
     "id": "jiu-jitsu-con-international-2027|2027-08-26",
@@ -1055,7 +1120,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/calendar",
     "accentColor": "#FFFFFF",
-    "scrapedAt": "2026-11-30T18:56:03.577Z"
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
   },
   {
     "id": "jiu-jitsu-con-no-gi-international-2027|2027-08-26",
@@ -1069,7 +1134,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/calendar",
     "accentColor": "#FFFFFF",
-    "scrapedAt": "2026-11-30T18:56:03.577Z"
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
   },
   {
     "id": "jiu-jitsu-con-kids-international-2027|2027-08-27",
@@ -1083,7 +1148,7 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/calendar",
     "accentColor": "#FFFFFF",
-    "scrapedAt": "2026-11-30T18:56:03.577Z"
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
   },
   {
     "id": "jiu-jitsu-con-kids-no-gi-international-2027|2027-08-27",
@@ -1097,6 +1162,6 @@
     "source": "ibjjf",
     "sourceUrl": "https://ibjjf.com/events/calendar",
     "accentColor": "#FFFFFF",
-    "scrapedAt": "2026-11-30T18:56:03.577Z"
+    "scrapedAt": "2026-12-07T18:59:03.705Z"
   }
 ]
